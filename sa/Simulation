@@ -1,0 +1,6 @@
+Time=0   | Student_ID=0 | Present=0 | Count=0 | Already_Marked=0 | Status=0
+Time=20  | Student_ID=1 | Present=1 | Count=1 | Already_Marked=0 | Status=1
+Time=30  | Student_ID=2 | Present=1 | Count=2 | Already_Marked=0 | Status=1
+Time=40  | Student_ID=3 | Present=1 | Count=3 | Already_Marked=0 | Status=1
+Time=50  | Student_ID=2 | Present=1 | Count=3 | Already_Marked=1 | Status=1
+Time=60  | Student_ID=4 | Present=1 | Count=4 | Already_Marked=0 | Status=1
